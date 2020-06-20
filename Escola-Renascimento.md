@@ -1,6 +1,6 @@
 # Artistas
 
-Sandro Botticelli <br>
+ <br>
 Fra Angelico <br>
 Rafael Sanzio <br>
 Verrochio <br>
