@@ -1,8 +1,8 @@
 Pintando o Sete
 
-Escolas:
-Renascimento
-Barroco
-Simbolismo
-Impressionismo
-Modernismo
+Escolas: <br>
+Renascimento <br>
+Barroco <br>
+Simbolismo <br>
+Impressionismo <br>
+Modernismo <br>
