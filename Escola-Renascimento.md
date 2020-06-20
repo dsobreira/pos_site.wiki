@@ -1,8 +1,8 @@
 # Artistas
 
-Sandro Botticelli
-Fra Angelico
-Rafael Sanzio
-Verrochio
-Michelangelo
-Giotto di Bondone
+Sandro Botticelli <br>
+Fra Angelico <br>
+Rafael Sanzio <br>
+Verrochio <br>
+Michelangelo <br>
+Giotto di Bondone <br>
