@@ -1,7 +1,7 @@
 Rembrandt
 escola artística: Barroco
 
-[Artista](https://pt.wikipedia.org/wiki/Rembrandt#/media/Ficheiro:WLA_metmuseum_Rembrandt_Self-portrait_1660.jpg)!
+<img src="https://pt.wikipedia.org/wiki/Rembrandt#/media/Ficheiro:WLA_metmuseum_Rembrandt_Self-portrait_1660.jpg">
 
 ano de nascimento: 1606
 ano de falecimento: 1669
